@@ -15,3 +15,4 @@ of your fork to our GitHub repository.
 
 If you need help with the creation of your GitHub token, read the inscructions given in the [token.pdf](token.pdf) file of this repository.
 
+TEST
