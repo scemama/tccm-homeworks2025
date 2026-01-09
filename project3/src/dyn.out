@@ -1,0 +1,19 @@
+ Reading .xyz file...
+ 
+number of lines in the file:     5
+number of atoms:                 3
+number of configurations:        1
+ 
+ Check if file parameters have been read correctly!!!
+ 
+ box parameters =    0.0000000000000000        0.0000000000000000        0.0000000000000000     
+ 
+ ============Initial coordinates x,y,z and mass of each atom============
+  -1.5000000000000000       -1.0000000000000000        0.0000000000000000        39.948000000000000     
+   2.0000000000000000       -1.0000000000000000        0.0000000000000000        39.948000000000000     
+   0.0000000000000000        2.0000000000000000        0.0000000000000000        39.948000000000000     
+ 
+ Starting MD with Velocity-Verlet:
+dt =            0.0200
+nsteps =          1000
+write every M =     10

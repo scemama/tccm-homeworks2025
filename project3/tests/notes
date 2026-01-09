@@ -1,0 +1,16 @@
+# Tests
+
+In this directory we find a test case of the program. It corresponds to a simple system of three argon (Ar) atoms interacting through the Lennard-Jones potential.
+
+The purpose of this test is to verify that:
+- Interatomic distances are correctly computed
+- The Lennard-Jones potential energy is correctly evaluated
+- The kinetic and total energies are correctly computed
+- The program runs without errors for a small and simple system
+
+The initial positions are chosen such that the system is stable and the
+energies remain finite.
+
+The total energy remains equal in each step of the dynamics.
+
+This test can be used as a basic validation of the implementation.

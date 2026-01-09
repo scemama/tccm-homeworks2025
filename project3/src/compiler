@@ -1,0 +1,3 @@
+#!/bin/bash
+
+gfortran module_acceleration.f90 module_energies.f90 module_read_distances.f90 module_verlet.f90 main.f90 -o dynamics.exe
