@@ -1,0 +1,23 @@
+ Insert name file matrix A
+
+ chosen option:Matrices/MATRIX_12_25p.sparse                                                                                                                                                                           
+ Insert name file matrix B
+
+ chosen option:Matrices/MATRIX_12_25p.sparse                                                                                                                                                                           
+ Insert number of matrix-matrix multiplications performed
+
+ chosen option:         100
+ Do you want to print the matrices? y/n (default is n)
+
+ chosen option:n 
+
+ ------------------ Sparse matrix multiplication ------------------
+ Time for sparse multiplication   7.2099999999999985E-004
+ Number of scalar multiplications
+         154
+
+ ------------------ Conversion to dense format and manual multiplication ------------------
+ Time for manual multiplication   7.7099999999999998E-004
+
+ ------------------ Multiplication with DGEMM ------------------
+ Time for multiplication using DGEMM   1.5200000000000023E-004

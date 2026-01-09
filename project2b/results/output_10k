@@ -1,0 +1,23 @@
+ dimension of the matrix
+        10000
+ 
+ convergence threshold
+   1.0000000000000000E-002
+ 
+ maximum number of iterations
+        10000
+ 
+ ------------------- CPU ONLY FORTRAN FUNCTIONS ---------------------
+ Total iterations         1453
+ lambda    1.990001948272848     
+ execution time cpu    130.1193988323212     
+ 
+ ------------------- GPU ---------------------
+ Total iterations         1453
+ lambda    1.990001948272848     
+ execution time gpu    3.530462026596069     
+ 
+ ------------------- CPU ONLY EXPLICIT FUNCTION ---------------------
+ Total iterations          1453
+ lambda    1.990001948272848     
+ execution time cpu    1343.780773162842     
